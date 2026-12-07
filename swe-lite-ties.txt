@@ -1,0 +1,2 @@
+adjacent separated p<.05: 0 of 39
+first rank significantly below rank 1: 5
